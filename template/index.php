@@ -8,7 +8,7 @@
 </head>
 <body>
     <?php
-        include 'css/nav.php'
+        include 'nav.php'
     ?>
 </body>
 </html>
